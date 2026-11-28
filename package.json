@@ -1,0 +1,10 @@
+{
+  "name": "photo-secrets",
+  "version": "0.1.0",
+  "description": "Day 10: what a photo file reveals (EXIF), and how to strip it. No dependencies.",
+  "type": "module",
+  "main": "exif.js",
+  "scripts": { "test": "node test.js", "simulate": "node simulate.js" },
+  "author": "xskriptx",
+  "license": "MIT"
+}
